@@ -1,0 +1,1446 @@
+
+========================================================================================================================
+PAGE 8
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-4
+15.	 If BUILDING is coded as 41527596 and RIVER as 85308, 
+what will be the code for BRIDGE?
+	
+(a)	 485670	 (b)	 485760	
+(c)	 486750	 (d)	 487650 
+16.	 If MONKO is coded as 57637, then POLKI be coded in the 
+same code?    
+	
+(a)	 98543	 (b)	 97452	
+(c)	 87532	
+(d)	 87431 
+17.	 If REASON is coded as 5 and BELIEVED as 7, what is the 
+code number for GOVERNMENT?
+	
+(a)	 6	
+(b)	 7	
+(c)	 9	
+(d)	 10 
+18.	 Let J = 1, K = 2, L = 5, M = 7, N = 11, O = 13, P = 17,
+	
+Find the letter to be inserted in the box in the relation given: 
+(N  + M) ÷ K = 31
+	
+(a)	 J	
+(b)	 L	
+(c)	 O	
+(d)	 P 
+19.	 Select the correct response. If RAJ = 29, EDUCATION = ?
+	
+(a)	 81	
+(b)	 86	
+(c)	 92	
+(d)	 97 
+20.	 If A = 1, HAT = 29, then PAN =?
+	
+(a)	 21	
+(b)	 31	
+(c)	 41	
+(d)	 28 
+21.	 In a code language P is denoted by 7, X by 9, M by 5, Z by 
+8, L by 2, T by 1, then ZLTPXM will be	
+	
+(a)	 812851	 (b)	 821591	
+(c)	 812715	 (d)	 821795 
+22.	 If BROAD means 19812, CLOCK means
+	
+(a)	 68262	 (b)	 68622	
+(c)	 26826	
+(d)	 37836 
+23.	 In a certain code, PEN is coded as 123, PENCIL as 123456, 
+CABLE as 48962, then 6283123456 means what?
+	
+(a)	 LACEPENCIL	
+(b)	 LINEPENCIL
+	
+(c)	 LANEPENCIL	
+(d)	 LEANPENCIL 
+24.	 If MUSTARD is written as 132119201184, then how is 
+PROFUSE written in that code?
+	
+(a)	 16815621195	
+(b)	 16181562195
+	
+(c)	 16181521195	
+(d)	 161815621195 
+25.	 If each of the letters in the English alphabet is assigned an 
+odd numerical value beginning A = 1, B
+
+========================================================================================================================
+PAGE 9
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-5
+45.	 If TABLE is written as 101 and HIM is written as 65. Then 
+HUMBLE can be written as:
+	
+(a)	 167	
+(b)	 177	
+(c)	 187	
+(d)	 197
+46.	 If THEM = 4589, WHITE = 82475, MINE = 4912 and HIM 
+= 289, then WHEAT = ?
+	
+(a)	 75406	 (b)	 85407	
+(c)	 28954	
+(d)	 75906
+47.	 In a certain code PROGRESS is written as ‘3’ and 
+DEVELOPMENT is written as ‘16’. How is 
+MANAGEMENT written in that code? 
+[DSSSB 2019]
+	
+(a)	 7	
+(b)	 6	
+(c)	 9	
+(d)	 8
+48.	 If HOTEL is coded as 12, then how is URVASI coded? 
+[DSSSB 2018]
+	
+(a)	 14	
+(b)	 13	
+(c)	 11	
+(d)	 15
+49.	 If POTATO is coded as 3, then the code of MASK will be 
+[RAS 2015]
+	
+(a)	 7	
+(b)	 4	
+(c)	 3	
+(d)	 1
+50.	 If RAMON is written as 12345 and DINESH as 675849, 
+then HAMAM will be written as 
+[CSAT 2018]
+	
+(a)	 92233	 (b)	 92323	
+(c)	 93322	
+(d)	 93232
+51.	 If MISTAKE is written as 4356127 in a certain code, how 
+would STEAM be written in that code? 
+[APPSC]
+	
+(a)	 13457	 (b)	 75614	
+(c)	 65741	
+(d)	 56714
+52.	 Certain code SLOB is written as 4379, FATE is written as 
+2685. How is ‘LOFT’ written in that code? [UP Police 2019]
+	
+(a)	 7539	
+(b)	 5626	
+(c)	 3728	
+(d)	 2091
+53.	
+In a certain code, PLUS is written as 6275 and ATOM is written 
+as 4813. How is PALM written in that code?
+[UPPCS 2019]
+	
+(a)	 6423	
+(b)	 8817	
+(c)	 3548	
+(d)	 5708
+54.	 If in a certain code, SILK is written as 1991211, then what 
+will COTTON be written as in the same code? 
+[UP Police 2018]
+	
+(a)	 31514152020	
+(b)	 35
+
+========================================================================================================================
+PAGE 10
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-6
+75.	 In a code language, ‘BLOCK’ is written as ‘31316412’. 
+How will ‘SUPREME’ be written in that language?  
+[SSC CPO 2020]
+	
+(a)	 192116185605	
+(b)	 202317206146
+	
+(c)	 192217196156	
+(d)	 202217196146
+76.	 If in a coding system, FIXED is coded as 86 and COMPANY 
+is coded as 101, then how will INTERIM be coded in the 
+same coding system?
+[SSC CPO 2020]
+	
+(a)	 102	
+(b)	 100	
+(c)	 99	
+(d)	 101
+77.	 If SEIZURE is coded as 8231592 and HARMONY is coded 
+as 1919144132, then how will PRODUCE be coded? 
+	
+(a)	 1194235242	
+(b)	 11122234569
+[DP 2010]
+	
+(c)	 11912236245	
+(d)	 1194232425
+78.	 In a code language, SKILL is written as 72. How will 
+CAREER be written as in that language? 
+[DP 2020]
+	
+(a)	 112	
+(b)	 82	
+(c)	 102	
+(d)	 92
+79.	 If EQUALITY is coded as 22832631827 and CONFIRM 
+is coded as 2465211894, then how will RESOURCE be 
+coded? 
+[DP 2020]
+	
+(a)	 922106392422	
+(b)	 922103629242
+	
+(c)	 921206932242	
+(d)	 921206923224
+80.	 If in a certain code, TWENTY is written as 863985 and 
+ELEVEN is written as 323039, how is TWELVE written 
+in that code? 
+[KVS 2013]
+	
+(a)	 863203	 (b)	 863584 	 (c)	 863903 	 (d)	 863063
+81.	 In a certain code, if DOG is written 4157, then what will 
+MAT be written as?
+[RRB ALP 2018]
+	
+(a)	 12120	 (b)	 13012	
+(c)	 13120	
+(d)	 14120
+82.	 If FAKE is coded as 52106 and MAD is coded as 1225, then 
+how will DEER be coded as? 
+[SSC CPO 2019]
+	
+(a)	 36419	 (b)	 36420	
+(c)	 47520	
+(d)	 35418
+83.	 If CAB =
+
+========================================================================================================================
+PAGE 11
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-7
+101.	 In a certain code, ‘A’ is represented by 1, ‘B’ by 2, ‘C’ by 3 
+and so on; then all multiples of 2 are assigned a code of 2 and 
+non-multiples of 2 are assigned a code of  1. In  this scheme 
+of coding, the word ‘TURBAN’ would be coded as:
+	
+(a)	 222112	 (b)	 221212	
+(c)	 212212	 (d)	 211221
+102.	 In the following question, unscramble the letters to form 
+a meaningful word. Then find out the correct numerical 
+position of the letters.
+H
+N
+R
+C
+A
+B
+1
+2
+3
+4
+5
+6
+	
+(a)	 314265	 (b)	 635241	
+(c)	 435216	 (d)	 215436
+103.	 Some alphabets are coded as given below:
+R
+T
+S
+U
+V
+A
+B
+C
+D
+E
+8
+5
+2
+0
+6
+7
+9
+1
+3
+4
+	
+Which groups of alphabets can be decoded from the 
+following group of numbers:  531602 
+	
+(a)	 TCDUVS	
+(b)	 CTDUVS
+	
+(c)	 TDVCUS	
+(d)	 TDCVUS 
+104.	 In the following question, unscramble the letters to form 
+a meaningful word. Then find out the correct numerical 
+position of the letters in this word.
+S
+O
+R
+I
+E
+V
+D
+C
+1
+2
+3
+4
+5
+6
+7
+8
+	
+(a)	 12645378	
+(b)	 35846217
+	
+(c)	 74182653	
+(d)	 83457621 
+Directions (105–106): In the following questions, a table is 
+provided in which letters are given in the first line and numbers 
+are given in the second line. Numbers are the codes for letters. 
+Choose the correct code as your answer from amongst the 
+suggested options.
+P
+N
+A
+J
+R
+V
+E
+S 
+T 
+M
+5
+7
+3
+4
+6
+1
+2
+8
+9
+0
+105.	 MPRATJ
+	
+(a)	 056349	 (b)	 056394	
+(c)	 053694	 (d)	 056794 
+106.	 921547
+	
+(a)	 TEVJPN	
+(b)	 TEVPJN
+	
+(c)	 TEVNJP	
+(d)	 
+
+========================================================================================================================
+PAGE 12
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-8
+120.	 In a certain code language, ‘INDIA’ is written as ‘LQGLD’, 
+then ‘JAPAN’ will be written as:
+	
+(a)	 MDTDR	
+(b)	 MDSDQ
+	
+(c)	 MDSDR	
+(d)	 MDTDQ 
+121.	 If RAMAYANA is written as BOBZBNBS, then GRANTH 
+is written as ___________
+	
+(a)	 JVPCTH	
+(b)	 JVOBSH
+	
+(c)	 IVPCTI	
+(d)	 IUOBSH 
+122.	 In a certain code language, ABSOLUTE is written as 
+ESBLOTUA. How will CALENDAR be written in that 
+code language?                                                                              
+	
+(a)	 RALNEADC	
+(b)	 RANLAEDC
+	
+(c)	 RLAENADC	
+(d)	 RLANEADC 
+123.	 If GOPAL is coded as MIVUR, then how will RADHA be 
+coded as:               
+	
+(a)	 XTJBG	
+(b)	 XUJCG
+	
+(c)	 XVJBG	
+(d)	 XUJBG 
+124.	 If BLACKSMITH is coded as CNBELUNKUJ, then 
+CHILDREN will be coded as:
+	
+(a)	 DIJMESFO	
+(b)	 DIJMEYEP
+	
+(c)	 DJINETEP	
+(d)	 DJJNETFP 
+125.	 If RATION is written as OXQFLK, then LUMBER may be 
+written as:              
+	
+(a)	 OXPEHU	
+(b)	 IRJYBO
+	
+(c)	 KTLADQ	
+(d)	 ITJABQ 
+126.	 If HOUSE is written as FQSUC, then how can CHAIR be 
+written in that code? 
+	
+(a)	 SHBGD	
+(b)	 AJYKP
+	
+(c)	 DIBJS	
+(d)	 SBJID 
+127.	 In a certain code language, APPROACH is coded as 
+CHOAPRAP. How will RESTRICT be coded?                                        
+	
+(a)	 CTRISTRE	
+(b)	 TCIRSTRE
+	
+(c)	 CTRISTER	
+(d)	 ERTSIRTC 
+128.	 In a certain code, ‘AMOUNT’ is written as ‘BNPTMS’. 
+How is ‘AROUND’ written in that code?
+	
+(a)	 BSPTMC	
+(b)	 BSUPTN
+	
+(c)	 BSPUNT	
+(d)	 ZXPVOE 
+129.	
+
+========================================================================================================================
+PAGE 13
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-9
+147.	 In a certain code, MISCHIEF is written as NKVGMOLN. 
+How is RELIEVED written in that code?
+	
+(a)	 SGOMJBLL	
+(b)	 SFMJFWFE
+	
+(c)	 SGOMJVED	
+(d)	 SEOIJVLD 
+148.	 In a certain code, ‘RATION’ is written as ‘RTANIO’. How 
+would ‘TRIBAL’ be written in the same code?
+	
+(a)	 TIRLBA	
+(b)	 TIRABL
+	
+(c)	 TRIALB	
+(d)	 TIRALB 
+149.	 If MOBILE is written as ZAMSUM, then how TUMOR 
+can be written in that code?
+	
+(a)	 HGYAD	
+(b)	 GGXYA
+	
+(c)	 IHZBE	
+(d)	 BRAIN 
+150.	 If in a certain code HYDROGEN is written as JCJZYSSD, 
+then how can ANTIMONY be written in that code?
+	
+(a)	 CPVKOQPR	
+(b)	 CRZQWABO
+	
+(c)	 ERXMQSRC	
+(d)	 GTZOSUTE 
+151.	 If FIREWOOD is written as ERIFDOOW, then how is 
+FRACTION written as?	
+	
+(a)	 ARFTTCNO	
+(b)	 NOITCARF
+	
+(c)	 CARFNOIT	
+(d)	 CRAFNOIT 
+152.	 In a language, FIFTY is written as CACTY, CAR as POL, 
+TAR as TOL. How can TARIFF be written in that language?
+	
+(a)	 TOEFDD	
+(b)	 TOEFEL
+	
+(c)	 TOLACC	
+(d)	 TOLADD
+153.	 In a code language if FRANK is written as UIZMP, then 
+‘CLOSE’ should written as 
+[APPSC]
+	
+(a)	 XOMHV	
+(b)	 YPMIW
+	
+(c)	 WNMIU	
+(d)	 XOLHV
+154.	 In a code language if TOWN is written as GLDM, then 
+SPARE should be written as 
+[APPSC]
+	
+(a)	 HKZVI	
+(b)	 HLZIV
+	
+(c)	 HKZIV	
+(d)	 HIZKV
+155.	 In a code language if TASK is written as WEXQ, then LORD 
+should be written as 
+[APPSC]
+	
+(a)	 OSWJ 	 (b)	 OSWI	
+(c)	 ORWJ	
+(d)	 OSVJ
+156.	 In a code language if LOCK is written as NQEM, then 
+RASH should be wr
+
+========================================================================================================================
+PAGE 14
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-10
+177.	 In a code language, ‘LOCAL’ is written as ‘mmfwq’. How 
+will ‘GLOBAL’ be written as in that langauge?  [DP 2020]
+	
+(a)	 hjxde	
+(b)	 hjwhg	
+(c)	 hixgf	
+(d)	 hjrxff
+178.	 In a certain code language, “FEARS” is written as 
+“HHCUU”. How is “STAIR” written in that code language? 
+	
+(a)	 VWLTC	
+(b)	 CLTUW
+[DP 2017]
+	
+(c)	 UWCLT	
+(d)	 WCTLX
+179.	 In a certain code language, ‘ENSOUL’ is written as 
+‘IJWKYH’. What is the code for ‘CHEWED’ in that code 
+language? 
+[DSSSB 2019]
+	
+(a)	 GDHSHZ	
+(b)	 GCDSCZ
+	
+(c)	 GDCSCZ	
+(d)	 GDISIZ
+180.	 If in a certain code, BROOM is coded as EURRP, then how 
+is EURRP coded? 
+[DSSSB 2019]
+	
+(a)	 HXVVS	
+(b)	 GXUUS
+	
+(c)	 HXUUS	
+(d)	 HXUUR
+181.	 If RAJESH is coded as SBKFTI, there how is URMILA 
+coded? 
+[DSSSB 2018]
+	
+(a)	 TQLHKZ	
+(b)	 VSNHMB
+	
+(c)	 BMJNSV	
+(d)	 None of these
+182.	 If LOTUS is coded as RTXXU, then FLOWER is coded as 
+	
+(a)	 LQSZGS	
+(b)	 MRTAHT
+[DSSSB 2018]
+	
+(c)	 MQTAHR	
+(d)	 LQSAGR
+183.	 If in a certain code, ‘SUMMIT’ is written as ‘KSQRGK’, 
+then how will ‘UMPIRE’ be written in that code? [RRB JE 2019]
+	
+(a)	 NKSCPG 	
+(b)	 NKCSPG
+	
+(c)	 NKSPCG 	
+(d)	 NKSCGP
+184.	 In a certain code, ‘BRACKET’ is written as ‘DPCAMCV’. 
+How is ‘BLOCK’ written in that code? [RRB JE CBT-1, 2019]
+	
+(a)	 DIQAM	
+(b)	 DJQAM
+	
+(c)	 DJPAM 	
+(d)	 DJQAN
+185.	 In a certain code, ‘NATION’ is coded as ‘OCWMTT’. How 
+would ‘COUNTRY’ be written in that code? [RRB JE 2019]
+	
+(a)	 DCXRYCF 	
+(b)	 DPXRYXF
+	
+(c)
+
+========================================================================================================================
+PAGE 15
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-11
+204.	 In a code language, HONEY is written as G4M2X. How is 
+STATUE written in that language?  [SSC CPO Tier-1, 2019]
+	
+(a)	 RS1S5D	
+(b)	 TS1S5D
+	
+(c)	 RS1T5D	
+(d)	 RS1S52
+205.	 If in a certain code COMPUTER is written as BNLOTSDQ, 
+then which of the following code would be written for 
+SOFTWARE? 
+[UPPCS 2019]
+	
+(a)	 RNESVBQD	
+(b)	 RNESABQD
+	
+(c)	 RNESABCD	
+(d)	 RNESVZQD
+206.	 If in a certain ‘DATE’ is written as ‘WZGV’, then which of 
+the following code would be written for ‘COME’? 
+	
+(a)	 XLNV	
+(b)	 LXNV
+[UPPCS 2019]
+	
+(c)	 VNXL	
+(d)	 XLVN
+207.	 In a certain code language, if EXTRNSIC is written as 
+CIXESNRT, then how will LEFTWING be written in the 
+same code language?
+[SSC MTS 2021]
+	
+(a)	 GNELIWTF	
+(b)	 ELGNTFIW
+	
+(c)	 GNIWTFEL	
+(d)	 TFELGNIW
+208.	 In a code language, SILVER is written as JDQMXQ and 
+WISDOM is written as IDRJXR. How will KENSTAR be 
+written as in that language?
+[SSC CHSL 2021]
+	
+(a)	 FZPWINY	
+(b)	 FZPIWNY
+	
+(c)	 FZWIPYN	
+(d)	 FPZWINY
+209.	 In a certain code language, PROFANE is written as 
+KOLCZKV. How will DISOBEY be written in that 
+language?
+[SSC CHSL 2021]
+	
+(a)	 APRYLVV	
+(b)	 WFHLYBB
+	
+(c)	 WHGYLBB	
+(d)	 ARPLYVV
+210.	 In a certain code language, ‘PERMIT’ is written as 
+‘VVLNOG’. How will ‘INERTIA’ be written in that 
+language?
+[SSC CGL 2021]
+	
+(a)	 OHYXZCU	
+(b)	 XOYHCZU
+	
+(c)	 OMYIZRU	
+(d)	 XYOHBCU
+211.	 In a certain code language, ‘COUNTRY’ is written as 
+‘BOWKXLF’. How will ‘DESPAIR’ be w
+
+========================================================================================================================
+PAGE 16
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-12
+227.	 Given below are numbers in the first line and symbols in 
+the second line. Numbers and symbols are code for each 
+other. Choose the correct code for given symbols. 
+1
+2
+3
+4
+5
+6
+7
+8
+9
++
+–
+×
+÷
+
+
+
+
+	
+Which number can be decoded from the following:        
+≠ □ ↑ × →
+	
+(a)	 57638	 (b)	 58637	
+(c)	 57648	
+(d)	 58647 
+228.	 Following words are written in a code language. Study them 
+carefully and find out the word to the given code.
+	
+CAR –  f a d	
+	
+SIT –   h y k
+	
+WELL – s i g g
+	
+MAP –  m a b	
+	
+Given code – f a g m
+	
+(a)	 CARP	 (b)	 CARE	
+(c)	 CALM	 (d)	 CAMP 
+229.	 Given below are capital letters in the first line and symbols 
+in the second line. Symbols and letters are codes 
+	
+for each other. Choose the correct code for the given letters. 
+A
+C
+E
+G
+H
+I
+O
+N
++
+–
+÷
+×
+=
+(
+)
+[
+P
+R
+T
+S
+B
+D
+M
+]
+≠
+||
+#
+\(|\)
+>
+<
+	
+HEIGHT
+	
+(a)	 = + (× || =	
+(b)	 = ÷ (× = || 
+	
+(c)	 = + (× = ||	
+(d)	 = ÷ (× || =
+230.	 In a code language, the following alphabets are coded in a 
+particular way:
+A
+B
+C
+D
+E
+F
+G
+†
+|
+||
+╫
+‡
+╬
+╞
+H
+I
+O
+P
+R
+S
+T
+U
+╡
+╟
+╪
+)
+^
+<
+>
+\
+	
+Which word can be decoded from the following?  
+| ╪ † < >
+	
+(a)  BOAST	(b)	 BOARD	 (c)	 BIRDS	 (d)	 BROAD
+231.	 The question given below is based upon the following set 
+of codes:
+Digit
+1
+3
+5
+4
+6
+0
+8
+7
+2
+Code
+A
+O
+Z
+L
+D
+T
+N
+H
+Q
+	
+Find the code for 21504.
+	
+(a)	 QNHOL	
+(b)	 QAZTL
+	
+(c)	 QADTL	
+(d)	 QDZON
+232.	 In a code language, the following alphabets are coded in a 
+particular way:
+	
+A
+?
+B
+
+========================================================================================================================
+PAGE 17
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-13
+243.	 In a certain code, ‘253’ means ‘books are old’; ‘546’ means 
+‘man is old’ and ‘378’ means ‘buy good books.’ What stands 
+for ‘are’ in that code?                                                             
+	
+(a)	 2	
+(b)	 3	
+(c)	 4	
+(d)	 5 
+244.	 In a certain code language, ‘481’ means ‘sky is blue’, ‘246’ 
+means ‘sea is deep’ and ‘698’ means ‘sea looks blue’. What 
+number is the code for ‘blue’.
+	
+(a)	 8	
+(b)	 6	
+(c)	 1	
+(d)	 9 
+245.	 In a code language, 123 means ‘hot filtered coffee’, 356 
+means ‘very hot day’, 589 means ‘day and night’. Which 
+numerical stands for ‘very’?
+	
+(a)	 5	
+(b)	 6	
+(c)	 8	
+(d)	 9
+246.	 If ‘ski rps tri’ stands for ‘nice Sunday morning’, ‘teh sti rps’ 
+stands for ‘every Tuesday morning’ and ‘ski ptr qlm’ stands 
+for ‘nice market place’, which word stands for ‘Sunday’?  
+	
+(a)	 ski	
+(b)	 rps	
+(c)	 tri	
+(d)	 qlm
+247.	 In a certain code ‘easy path to win’ is coded as ‘ad mi ja 
+no’, ‘the path to heaven’ is coded as ‘ku ja ig ad’, ‘win of 
+the tomorrow’ is coded as ‘be ku zo mi’ and ‘to tell of night’ 
+is coded as ‘be li ya ja’. What is the code used for the word 
+‘tell’?
+	
+(a)	 be	
+(b)	 li
+	
+(c)	 ya	
+(d)	 Cannot be determined
+248.	 In a certain language, ‘colors of the sky’ is written as ‘ki la fa 
+so’, ‘rainbow colors’ is written as ‘ro ki’ ‘sky high rocket’ is 
+written as ‘la pe jo’ ‘the rocket world’ is written as ‘pe so ne’. 
+Which of the following is the code for ‘colours sky high’?
+	
+(a)	 
+
+========================================================================================================================
+PAGE 18
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-14
+266.	 In a code language, if ‘I like chocolate’ is written as ‘958’, 
+‘we bought chocolates’ is written as ‘153’, and ‘we like 
+them’ is written as ‘816’, then how would ‘I bought them’ 
+be written in this language?
+[SSC CPO 2020]
+	
+(a)	 936	
+(b)	 251	
+(c)	 951	
+(d)	 859
+267.	 In a code language, if ‘fast and furious’ is written as ‘co mo 
+jo’, ‘do it fast’ is written as ‘cha mo ga’, and ‘she did it’ is 
+written as ‘ga la nop’, then what will be the code for the 
+word ‘do’ in this language? 	 
+[SSC CPO 2020]
+	
+(a)	 nop	
+(b)	 ga	
+(c)	 mo	
+(d)	 cha
+268.	 In a certain coding system, ‘how are you’ is coded as ‘639’, 
+‘are you fine today’ is coded as ‘6453’, and ‘stay fine’ is 
+coded as ‘58’. What is the code for ‘today’ in this system? 
+	
+(a)	 5	
+(b)	 8
+[SSC CPO 2020]
+	
+(c)	 4	
+(d)	 6
+269.	 In a certain system ‘Read this book’ is coded as ‘689’. ‘This 
+book is useful’ is coded as ‘9675’, and ‘Useful book is good’ 
+is coded as ‘5479’. What is the code for ‘This book is good’ 
+in this system? 
+[SSC CPO 2020]
+	
+(a)	 8495	
+(b)	 6457	
+(c)	 4965	
+(d)	 7859
+270.	 A person wired his brother as R T D F M O C E L N 
+N P S U G I D F Q S R T N P N P M O and he meant 
+“Send mother soon”. A day later he received the reply, 
+LNNPSUGIDFQSHJRTHJKMKM. What did he mean? 
+[APPSC]
+	
+(a)	 Mother is arriving	
+(b)	 Mother cannot come
+	
+(c)	 Mother is ill	
+(d)	 Mother not here
+Directions (271–273):  Read the following information to 
+answer these q
+
+========================================================================================================================
+PAGE 19
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-15
+2.	
+(b)  We have D
++7
+A
+1
+8
+N
+14
+21
+G
+7
+14
+E
+5
+12
+R
+18
+25
++7
++7
++7
++7
++7
+11
+4
+	
+      Similarly, M
+13
+20
+A
+1
+8
+C
+3
+10
+H
+8
+15
+I
+9
+16
+N
+14
+21
+E
+5
+12
++7
++7
++7
++7
++7
++7
++7
+3.	
+(a)  We have,  A
+5
+B
+3
+L
+2
+E
+4
+B
+3
+I
+6
+N
+1
+G
+7
+O
+8
+	
+       Similarly, B
+3
+A
+5
+N
+1
+G
+7
+L
+2
+E
+4
+4.	
+(c)  We have,  D
+4
+E
+5
+A
+1
+F
+6
+6154
+	
+ Similarly,      F
+6
+R
+18
+O
+15
+W
+23
+142315186
+N
+14
+5.	
+(d)  We have, 
+	
+    and    
+  	
+	
+Therefore, 
+6.	
+(b)	  L
+12
+A
+1
+C
+3
+K
+11
+12 × 1 × 3 × 11 = 396
+	
+	
+Similarly, D
+4
+R
+18
+A
+1
+G
+7
+4 × 18 × 1 × 7 = 504
+7.	
+(b) We consider the opposite alphabet series as shown below:
+	
+       
+A
+Z
+B
+Y
+C
+X
+D
+W
+E
+V
+26
+25
+24
+23
+22
+... and so on
+	
+Clearly, the code for any letter with position number n is given by 
+(26 – n + 1).
+	
+Now, 	A → (26 – 1 + 1) = 26
+	
+	
+X → (26 – 24 + 1) = 3
+	
+	
+R → (26 – 18 + 1) = 9
+	
+	
+A → (26 – 1 + 1) = 26
+	
+	
+Y → (26 – 25 + 1) = 2
+	
+	
+X – RAY = 3 + 9 + 26 + 2 = 40
+	
+	
+W → (26 – 23 + 1) = 4
+	
+	
+H → (26 – 8 + 1) = 19
+	
+	
+A → (26 – 1 + 1) = 26
+	
+	
+T → (26 – 20 + 1) = 7
+	
+	
+WHAT =  4 + 19 + 26 + 7 = 56.
+8.	
+(c) If A → 1
+	
+	
+C
+3
+A
+1
+T
+20
+3 × 1 × 20 = 60
+	
+	
+Similarly, M
+13
+A
+1
+N
+14
+13 × 1 × 14 = 182
+.
+9.	
+(a)  3
+R
+4
+O
+5
+P
+6
+E
+1
+A
+5
+P
+5
+P
+2
+L
+6
+E
+	
+Therefore,  5
+P
+4
+O
+6
+E
+1
+A
+3
+R
+10.	 (a) We have,    A = 1  and  ASS = 39
+	
+Therefore,  
+	
+(Sum of the positions of letters in the alphabetic series). 
+11.	 (a)  
+	
+(Positions of the alphabets in the alphabetical series).
+	
+Therefore,  
+12.	 (a)   
+ 
+	
+Similarly,  
+13.	 (
+
+========================================================================================================================
+PAGE 20
+========================================================================================================================
+
+Reasoning for Competitions  Coding–Decoding   1-16
+	
+Thus, the code for any letter is obtained by subtracting 8 from its 
+position number.
+	
+	
+P
+16
+8
+O
+15
+7
+L
+12
+4
+K
+11
+3
+I
+9
+1
+(Position Number)
+–8
+–8
+–8
+–8
+–8
+17.	 (c) Code for any word = Number of letters – 1.
+	
+∴ REASON has 6 letters. Its code is 6 – 1 = 5;
+	
+BELIEVED has 8 letters. Its code is 8 – 1 = 7;
+	
+GOVERNMENT has 10 letter. Its code is 10 – 1 = 9.
+18.	 (b) (Nx + M) ÷ K = 31
+	
+⇒ (Nx + M) ÷ K = 31  ⇒ (11x + 7) ÷ 2 = 31
+	
+⇒ 11x + 7 = 62 ⇒ 11x = 55   ⇒ x = 5
+	
+⇒ x = L.
+[ L = 5]
+	
+Hence, L must be inserted in the box.
+19.	 (c)   R
+18
+A
+1
+J
+10
+	
+RAJ = 18 + 1 + 10 = 29
+	
+       
+E
+5
+D
+4
+U
+21
+C
+3
+A
+1
+T
+20
+I
+9
+O
+15
+N
+14
+	
+∴ EDUCATION = 5 + 4 + 21 + 3 + 1 + 20 + 9 + 15 + 14 = 92.
+20.	 (b)  	 H
+8
++
+A
+1
+T
+20
++
+= 29
+	
+Similarly, P
+16 +
+A
+1
+N
+14
++
+= 31
+21.	 (d)  Z
+8
+L
+2
+T
+1
+P
+7
+X
+9
+M
+5 = 821795
+22.	 (c) Given:	
+ B
+1
+R
+9
+O
+8
+A
+1
+D
+2
+	
+The relation is A, B = 1;  C, D = 2;  E, F = 3 and so on.
+ The code for any alphabet is determined by the following 
+rule:
+ If  is the position of the letter in English alphabet,
++1
+ then code is 
+ if  is even and 
+ if  is odd
+2
+2
+n
+n
+n
+n
+n
+
+
+
+
+
+
+
+
+
+
+
+
+Note :
+Rule :
+	
+Therefore,  C
+2
+L
+6
+O
+8
+C
+2
+K
+6
+23.	 (d) Given:  P
+1
+E
+2
+N
+3
+	        P
+1
+E
+2
+N
+3
+C
+4
+I
+5
+L
+6
+	
+    	
+C
+4
+A
+8
+B
+9
+L
+6
+E
+2
+	
+Therefore,
+	
+6
+L
+2
+E
+8
+A
+3
+N
+1
+P
+2
+E
+3
+N
+4
+C
+5
+I
+6
+L
+24.	 (d)  We have,   M
+13
+U
+21
+S
+19
+T
+20
+A
+1
+R
+18
+D
+4
+	
+Therefore,   P
+16
+R
+18
+O
+15
+F
+6
+U
+21
+S
+19
+E
+5
+25.	 (b) After assigning odd numerical val

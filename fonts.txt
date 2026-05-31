@@ -1,0 +1,150 @@
+================================================================================
+TEXT : 'Reasoning for Competitions'
+FONT : Calibri-Bold
+FLAGS: 16
+SIZE : 11.0
+================================================================================
+TEXT : '\uf0c4'
+FONT : Wingdings-Regular-SC700
+FLAGS: 0
+SIZE : 11.0
+================================================================================
+TEXT : 'C'
+FONT : Century731BT-BoldA-SC700
+FLAGS: 20
+SIZE : 9.5
+================================================================================
+TEXT : 'oding'
+FONT : Century731BT-BoldA-SC700
+FLAGS: 20
+SIZE : 6.650000095367432
+================================================================================
+TEXT : '–D'
+FONT : Century731BT-BoldA-SC700
+FLAGS: 20
+SIZE : 9.5
+================================================================================
+TEXT : 'ecoding'
+FONT : Century731BT-BoldA-SC700
+FLAGS: 20
+SIZE : 6.650000095367432
+================================================================================
+TEXT : '\uf0c3'
+FONT : Wingdings-Regular-SC700
+FLAGS: 0
+SIZE : 11.0
+================================================================================
+TEXT : '1-'
+FONT : Palatino-Bold-SC700
+FLAGS: 20
+SIZE : 10.271319389343262
+================================================================================
+TEXT : '3'
+FONT : Century731BT-BoldA-SC700
+FLAGS: 20
+SIZE : 11.29845142364502
+================================================================================
+TEXT : 'T'
+FONT : Swiss721BT-Black-SC700
+FLAGS: 0
+SIZE : 11.0
+================================================================================
+TEXT : 'ype'
+FONT : Swiss721BT-Black-SC700
+FLAGS: 0
+SIZE : 7.699999809265137
+================================================================================
+TEXT : '5.'
+FONT : Swiss721BT-Black-SC700
+FLAGS: 0
+SIZE : 11.0
+================================================================================
+TEXT : 'Sentence Coding\x08'
+FONT : Century731BT-BoldItalicA
+FLAGS: 22
+SIZE : 12.0
+================================================================================
+TEXT : 'Here some messages are given in the coded language'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'and the code for a particular word or message is'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'required to answer the question.'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'Any two messages bearing a common word are picked up to'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'analyse the codes.'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'Example 13.'
+FONT : TimesNewRomanPS-BoldMT
+FLAGS: 20
+SIZE : 10.0
+================================================================================
+TEXT : 'In a certain language, ‘moon is a satellite’ is'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'written as ‘la ka ja ha’, ‘satellite is present in space’ is written'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : '‘ha ka ga fa da’ and ‘earth has one satellite’ is written as'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : '‘sa ma na ha’, then what is the code for the word ‘satellite’?'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 10.0
+================================================================================
+TEXT : 'Solution.'
+FONT : TimesNewRomanPS-BoldMT
+FLAGS: 20
+SIZE : 10.0
+================================================================================
+TEXT : 'moon'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602
+================================================================================
+TEXT : 'is'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602
+================================================================================
+TEXT : 'a'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602
+================================================================================
+TEXT : 'satellite'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602
+================================================================================
+TEXT : 'la'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602
+================================================================================
+TEXT : 'ka'
+FONT : TimesNewRomanPSMT
+FLAGS: 4
+SIZE : 8.958856582641602

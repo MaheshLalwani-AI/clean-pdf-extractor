@@ -1,0 +1,582 @@
+
+================================================================================
+PAGE 15
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-11
+204.	 In a code language, HONEY is written as G4M2X. How is 
+STATUE written in that language?  [SSC CPO Tier-1, 2019]
+	
+(a)	 RS1S5D	
+(b)	 TS1S5D
+	
+(c)	 RS1T5D	
+(d)	 RS1S52
+205.	 If in a certain code COMPUTER is written as BNLOTSDQ, 
+then which of the following code would be written for 
+SOFTWARE? 
+[UPPCS 2019]
+	
+(a)	 RNESVBQD	
+(b)	 RNESABQD
+	
+(c)	 RNESABCD	
+(d)	 RNESVZQD
+206.	 If in a certain ‘DATE’ is written as ‘WZGV’, then which of 
+the f
+
+================================================================================
+PAGE 16
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-12
+227.	 Given below are numbers in the first line and symbols in 
+the second line. Numbers and symbols are code for each 
+other. Choose the correct code for given symbols. 
+1
+2
+3
+4
+5
+6
+7
+8
+9
++
+–
+×
+÷
+
+
+
+
+	
+Which number can be decoded from the following:        
+≠ □ ↑ × →
+	
+(a)	 57638	 (b)	 58637	
+(c)	 57648	
+(d)	 58647 
+228.	 Following words are written in a code language. Study them 
+carefully and find out the word to the given code.
+	
+CAR –
+
+================================================================================
+PAGE 17
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-13
+243.	 In a certain code, ‘253’ means ‘books are old’; ‘546’ means 
+‘man is old’ and ‘378’ means ‘buy good books.’ What stands 
+for ‘are’ in that code?                                                             
+	
+(a)	 2	
+(b)	 3	
+(c)	 4	
+(d)	 5 
+244.	 In a certain code language, ‘481’ means ‘sky is blue’, ‘246’ 
+means ‘sea is deep’ and ‘698’ means ‘sea looks blue’. What 
+number is the code for ‘blue’.
+	
+(a)	 8	
+(b)	 6	
+(c)	 1	
+(d)	 9 
+245.	 In
+
+================================================================================
+PAGE 18
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-14
+266.	 In a code language, if ‘I like chocolate’ is written as ‘958’, 
+‘we bought chocolates’ is written as ‘153’, and ‘we like 
+them’ is written as ‘816’, then how would ‘I bought them’ 
+be written in this language?
+[SSC CPO 2020]
+	
+(a)	 936	
+(b)	 251	
+(c)	 951	
+(d)	 859
+267.	 In a code language, if ‘fast and furious’ is written as ‘co mo 
+jo’, ‘do it fast’ is written as ‘cha mo ga’, and ‘she did it’ is 
+written as ‘ga la nop’, then what will
+
+================================================================================
+PAGE 19
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-15
+2.	
+(b)  We have D
++7
+A
+1
+8
+N
+14
+21
+G
+7
+14
+E
+5
+12
+R
+18
+25
++7
++7
++7
++7
++7
+11
+4
+	
+      Similarly, M
+13
+20
+A
+1
+8
+C
+3
+10
+H
+8
+15
+I
+9
+16
+N
+14
+21
+E
+5
+12
++7
++7
++7
++7
++7
++7
++7
+3.	
+(a)  We have,  A
+5
+B
+3
+L
+2
+E
+4
+B
+3
+I
+6
+N
+1
+G
+7
+O
+8
+	
+       Similarly, B
+3
+A
+5
+N
+1
+G
+7
+L
+2
+E
+4
+4.	
+(c)  We have,  D
+4
+E
+5
+A
+1
+F
+6
+6154
+	
+ Similarly,      F
+6
+R
+18
+O
+15
+W
+23
+142315186
+N
+14
+5.	
+(d)  We have, 
+	
+    and    
+  	
+	
+Therefore, 
+6.	
+(b)	  L
+12
+A
+1
+C
+3
+K
+11
+12 × 1 ×
+
+================================================================================
+PAGE 20
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-16
+	
+Thus, the code for any letter is obtained by subtracting 8 from its 
+position number.
+	
+	
+P
+16
+8
+O
+15
+7
+L
+12
+4
+K
+11
+3
+I
+9
+1
+(Position Number)
+–8
+–8
+–8
+–8
+–8
+17.	 (c) Code for any word = Number of letters – 1.
+	
+∴ REASON has 6 letters. Its code is 6 – 1 = 5;
+	
+BELIEVED has 8 letters. Its code is 8 – 1 = 7;
+	
+GOVERNMENT has 10 letter. Its code is 10 – 1 = 9.
+18.	 (b) (Nx + M) ÷ K = 31
+	
+⇒ (Nx + M) ÷ K = 31  ⇒ (11x + 7) ÷ 2 = 31
+	
+⇒ 11x + 7 = 6
+
+================================================================================
+PAGE 21
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-17
+	
+Therefore,  E
+5 +
+S
+19 +
+T
+20 +
+I
+9 +
+M
+13 +
+A
+1 +
+T
+20
+E
+= 92
++ 5
+34.  (d)  	A
+1
+2
+B
+2
+4
+C
+3
+6
+×2
+... and so on.
+×2
+×2
+
+	
+Therefore, 	
+I
+9
+18
+N
+14
+28
+D
+4
+8
+I
+9
+18
+A
+1
+2
+×2
+×2
+×2
+×2
+×2
+	
+∴  INDIA = 18 + 28 + 8 + 18 + 2 = 74.
+35.	 (c) 	 I
+0
+N
+3
+D
+8
+U
+6
+S
+5
+        T
+2
+E
+4
+N
+3
+N
+3
+I
+0
+S
+5
+	  
+	
+Therefore,  S
+5
+T
+2
+U
+6
+D
+8
+E
+4
+N
+3
+T
+2
+= 5268432
+36.	 (b) 	 We have,   D
+4
+E
+5
+A
+1
+R
+18
+6
+8
+3
+21
++2
++3
++2
++3
+	
+Similarly,
+	
+T
+20
+R
+18
+A
+1
+C
+3
+22
+21
+3
+
+================================================================================
+PAGE 22
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-18
+Similarly,
+H
+O
+T
+E
+L
+8
+15
+20
+5
+12
+	
+⇒ (8 + 15 + 20 + 5 + 12) ÷ 5 = 12.
+43.	 (c)  RAHUL → 18 + 1 + 8 + 21 + 12 = 60 ⇒ 6 + 0 = 6 ⇒ 62 = 36
+	
+AKSH → 1 + 11 + 19 + 8 = 39 ⇒ 3 + 9 = 12 ⇒ 122 = 144	
+	
+Similarly, PRIYANKA → 16 + 18 + 9 + 25 + 1 + 14 + 11 + 1 = 95 
+	
+⇒ 9 + 5 = 14 ⇒ 142 = 196.
+44.	 (b)  SHIMLA → 19 + 8 + 9 + 13 + 12 + 1 = 62 ⇒ 6 – 2 = 4
+	
+DELHI → 4 + 5 + 12 + 8 + 9 = 38 ⇒ 3 – 8 = – 5
+	
+Similarly,
+	
+INDORE → 9 + 14 + 4 + 15 + 18 + 5 = 6
+
+================================================================================
+PAGE 23
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-19
+	
+Similarly,   TUNE	 = (20 + 21 + 14 + 5) – 4 
+	
+	
+	
+	
+	
+= 60 – 4 = 56.
+ 
+The code value is the differences of sum of the values of the letters 
+and number of letters in the word.
+ 
+Hence, ‘LYRIC’ 
+= (12 + 25 + 18 + 9 + 3) – 5 
+	
+	
+	
+	
+	
+= 67 – 5 = 62. 
+64.	 (d)  We have,   
+W
+23
+A
+1
+N
+14
+D
+4
+24
+0
+15
+3
++1
+–1
++1
+–1
+                
+C
+3
+U
+21
+R
+18
+D
+4
+4
+20
+19
+3
++1
+–1
++1
+–1
+	
+Similarly,       
+E
+5
+A
+1
+S
+19
+T
+20
+6
+0
+20
+19
++1
+–1
++1
+–1
+65.	 (b)  We h
+
+================================================================================
+PAGE 24
+================================================================================
+Reasoning for Competitions  Coding–Decoding   1-20
+	
+For Vowels:  A (1), E (2), I (3), O (4), U (5)
+Word
+S
+E
+I
+Z
+U
+R
+E
+Code
+8
+2
+3
+1
+5
+9
+2
+Word
+H
+A
+R
+M
+O
+N
+Y
+Code
+19
+1
+9
+14
+4
+13
+2
+	
+Similarly,
+Word
+P
+R
+O
+D
+U
+C
+E
+Code
+11
+9
+4
+23
+5
+24
+2
+78.	 (a)  The logic is: Sum of positional values of letters of the word in 
+reverse alphabetical order.
+	
+	
+S + K + I + L + L = 8 + 16 + 18 + 15 + 15 = 72
+	
+Similarly,
+	
+	
+C + A + R + E + E + R = 24 + 26 + 9 + 22 + 22 + 9 = 112.
+79.	 (a)  The logic is: For letters 
