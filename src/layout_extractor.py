@@ -1,38 +1,85 @@
 from __future__ import annotations
 
-from pprint import pprint
-
 import pymupdf
 
-
-def main() -> None:
-    pdf = pymupdf.open("data/input.pdf")
-
-    page = pdf[6]  # Page 7
-
-    data = page.get_text("rawdict")
-
-    print()
-    print("=" * 80)
-    print("TOP LEVEL KEYS")
-    print("=" * 80)
-
-    print(data.keys())
-
-    print()
-    print("=" * 80)
-    print("FIRST BLOCK")
-    print("=" * 80)
-
-    pprint(data["blocks"][0])
-
-    print()
-    print("=" * 80)
-    print("BLOCK COUNT")
-    print("=" * 80)
-
-    print(len(data["blocks"]))
+from models import TextRun
 
 
-if __name__ == "__main__":
-    main()
+class LayoutExtractor:
+    def __init__(
+        self,
+        pdf_path: str,
+    ) -> None:
+        self.pdf_path = pdf_path
+
+    def extract_page(
+        self,
+        page_number: int,
+    ) -> list[TextRun]:
+        pdf = pymupdf.open(
+            self.pdf_path
+        )
+
+        page = pdf[page_number - 1]
+
+        raw = page.get_text(
+            "rawdict"
+        )
+
+        runs: list[TextRun] = []
+
+        for block_index, block in enumerate(
+            raw["blocks"]
+        ):
+            if "lines" not in block:
+                continue
+
+            for line_index, line in enumerate(
+                block["lines"]
+            ):
+                for span_index, span in enumerate(
+                    line["spans"]
+                ):
+                    text = "".join(
+                        char["c"]
+                        for char in span.get(
+                            "chars",
+                            [],
+                        )
+                    )
+
+                    if not text.strip():
+                        continue
+
+                    runs.append(
+                        TextRun(
+                            text=text,
+                            font=span.get(
+                                "font",
+                                "",
+                            ),
+                            size=float(
+                                span.get(
+                                    "size",
+                                    0,
+                                )
+                            ),
+                            flags=int(
+                                span.get(
+                                    "flags",
+                                    0,
+                                )
+                            ),
+                            bbox=tuple(
+                                span.get(
+                                    "bbox"
+                                )
+                            ),
+                            page_number=page_number,
+                            block_index=block_index,
+                            line_index=line_index,
+                            span_index=span_index,
+                        )
+                    )
+
+        return runs

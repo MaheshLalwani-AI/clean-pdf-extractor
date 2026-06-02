@@ -2,100 +2,50 @@ from __future__ import annotations
 
 import re
 
-from models import Question
+from models import PageData, Question
 
-
-QUESTION_PATTERN = re.compile(
-    r"(?m)^\s*(\d+)\.\s*"
-)
-
-OPTION_PATTERN = re.compile(
-    r"\(\s*([abcd])\s*\)\s*(.*?)(?=(\(\s*[abcd]\s*\)|$))",
-    re.IGNORECASE | re.DOTALL,
+QUESTION_START = re.compile(
+    r"^(\d+)\.\s*(.*)$"
 )
 
 
 class QuestionParser:
     def parse_page(
         self,
-        page_number: int,
-        text: str,
+        page: PageData,
     ) -> list[Question]:
-        questions: list[Question] = []
 
-        matches = list(
-            QUESTION_PATTERN.finditer(text)
-        )
+        current_number: int | None = None
+        current_lines: list[str] = []
 
-        for index, match in enumerate(matches):
-            question_number = int(
-                match.group(1)
-            )
+        for line in page.lines:
+            line = line.strip()
 
-            start = match.end()
+            match = QUESTION_START.match(line)
 
-            if index + 1 < len(matches):
-                end = matches[index + 1].start()
-            else:
-                end = len(text)
+            if match:
 
-            block = text[start:end].strip()
+                if current_number == 21:
+                    print()
+                    print("=" * 80)
+                    print("QUESTION 21 BLOCK")
+                    print("=" * 80)
 
-            question = self._parse_question_block(
-                page_number=page_number,
-                question_number=question_number,
-                block=block,
-            )
+                    print(
+                        "\n".join(current_lines)
+                    )
 
-            if question:
-                questions.append(question)
+                    print()
 
-        return questions
+                current_number = int(
+                    match.group(1)
+                )
 
-    def _parse_question_block(
-        self,
-        page_number: int,
-        question_number: int,
-        block: str,
-    ) -> Question | None:
-        option_matches = list(
-            OPTION_PATTERN.finditer(block)
-        )
+                current_lines = [
+                    match.group(2).strip()
+                ]
 
-        if len(option_matches) < 4:
-            return None
+            elif current_number is not None:
+                current_lines.append(line)
 
-        question_text = block[
-            : option_matches[0].start()
-        ].strip()
-
-        options = {
-            "a": "",
-            "b": "",
-            "c": "",
-            "d": "",
-        }
-
-        for match in option_matches:
-            option_letter = (
-                match.group(1)
-                .lower()
-            )
-
-            option_text = (
-                match.group(2)
-                .replace("\n", " ")
-                .strip()
-            )
-
-            options[option_letter] = option_text
-
-        return Question(
-            question_number=question_number,
-            page_number=page_number,
-            question_text=question_text,
-            option_a=options["a"],
-            option_b=options["b"],
-            option_c=options["c"],
-            option_d=options["d"],
-        )
+        return []
